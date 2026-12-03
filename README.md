@@ -13,3 +13,5 @@ The GNU Radio flowgraph is provided, and the pipeline explained in detail in the
 7. That value is transformed into a distance value using the _target distance_ equation on slide 4
 
 Calculated distance accurately tracks the sliding _range_ value, though there are still issues with the waveform of the beat frequency that I haven't figured out. Although my independent work is complete, questions, critiques, and suggestions for this project are welcome at ASR195@pitt.edu
+
+Attached test_echo_HBW/LBW.grc files demonstrate hardware limitations of the physical Adalm Pluto module.
